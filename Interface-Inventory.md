@@ -2,7 +2,7 @@
 
 De opdracht was dat we een gezamenlijke interface inventory zouden maken. 
 
-In de link hieronder staat onze interface inventory die bestaat uit typhografie, buttons etc van alle squadleden. 
+In de link hieronder staat onze interface inventory die bestaat uit typhografie, buttons etc van alle squadleden samen. 
 
 [Miro Interface Inventory](https://miro.com/app/board/uXjVNPzM_pM=/)
 
