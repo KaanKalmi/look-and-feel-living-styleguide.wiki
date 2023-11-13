@@ -1,2 +1,7 @@
-Welkom bij de living styleguide wiki, hier kun je onder andere onze interface inventory zien maar ook de living styleguide zelf. 
+Welkom bij de Living Styleguide wiki!
+
+[Interface Inventory](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Interface-Inventory)
+
+
+
 
