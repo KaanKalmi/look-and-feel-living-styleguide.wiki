@@ -1,2 +1,2 @@
-*  [Opdracht](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Home)
+*  [Interface Inventory](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Interface-Inventory)
 *  [Analyseren](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Analyseren)
