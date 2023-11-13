@@ -4,7 +4,8 @@ Welkom bij de Living Style guide wiki van Team CrossmarX!
 > Hier kun je bekijken hoe onze gezamenlijke interface inventory er uit ziet met alle elementen van onze designs waaronder de typhografie, buttons, forms en nog meer...
 
 [Analyseren  🔍](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Analyseren)
-> Hier kun je bekijken hoe onze gezamenlijke interface inventory er uit ziet met alle elementen van onze designs waaronder de typhografie, buttons, forms en nog meer...
+> Lees hier alles over de onze analysseerfases en hoe dat is gelopen! 
+
 
 
 
