@@ -6,6 +6,10 @@ Welkom bij de Living Style guide wiki van Team CrossmarX!
 [Analyseren  🔍](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Analyseren)
 > Lees hier alles over de onze analysseerfases en hoe dat is gelopen! 
 
+[Ontwerpen 🎨 ](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Ontwerpen)
+
+[Bouwen](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Bouwen)
+
 
 
 
