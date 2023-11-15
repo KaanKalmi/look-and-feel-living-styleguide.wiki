@@ -1,4 +1,4 @@
-## Taakverdeling project style guide
+## Taakverdeling Bouwen Style Guide 
 
 ### Anna-Kyra 👩‍💻 
 
