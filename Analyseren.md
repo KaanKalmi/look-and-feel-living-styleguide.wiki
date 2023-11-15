@@ -8,7 +8,7 @@ We zijn begonnen met het kiezen van de kleuren voor de style guide met de hulp v
 
 ### Stijl 👔 
 
-De opdrachtgever wil graag een modern, minimalistisch, leuk en energiebesparend design. 
+De opdrachtgever wil graag een modern, minimalistisch, leuk (speels) en energiebesparend design. 
 
 ### Kleur 🟧 
 
