@@ -36,9 +36,9 @@ We zijn begonnen met het kiezen van de kleuren voor de style guide met de hulp v
 
 ### Jason 👨‍💻 
 
-*
+* Navigation code voor style guide maken
 
-*
+* Wiki documentatie bijhouden en netjes / duidelijk maken
 
 
 > Zie hieronder het door ons gekozen kleurenpalet
