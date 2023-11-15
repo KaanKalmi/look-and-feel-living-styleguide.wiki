@@ -20,6 +20,8 @@ De opdrachtgever wil graag een modern, minimalistisch, leuk (speels) en energieb
 
 ### Navigatie 🧭 
 
+Omdat de opdrachtgever graag een minimalistisch en modern design wilt hebben we gekozen voor een simpele maar moderne navigatie.
+
 ### Buttons ⏸️ 
 
 ### Grafieken en Tabellen 📈
