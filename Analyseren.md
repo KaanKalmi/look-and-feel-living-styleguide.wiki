@@ -12,7 +12,17 @@ De opdrachtgever wil graag een modern, minimalistisch, leuk (speels) en energieb
 
 ### Kleur 🟧 
 
-> Zie hieronder het door ons gekozen kleurenpalet
+Zie hieronder het door ons gekozen kleurenpalet op [Coolors](https://coolors.co/)
+
+Achtergrond kleur : #272932
+
+Primaire kleur : #947EBO
+
+Secundaire kleur : #519879
+
+Text kleur : #ECF8F8
+
+Accent kleur : #FB8B24
 
 ![image](https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/143999883/1ed3f5f2-2f88-4965-a4ef-480547d36a29)
 
