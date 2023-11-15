@@ -1,3 +1,33 @@
-## Alles over het bouwen van dit project
+## Taakverdeling project style guide
+
+### Anna-Kyra 👩‍💻 
+
+*
+
+*
+
+### Kaan 👨‍💻 
+
+*
+
+*
+
+### Ilona 👩‍💻 
+
+*
+
+*
+
+### Metehan 👨‍💻 
+
+*
+
+*
+
+### Jason 👨‍💻 
+
+* 
+
+*
 
 
