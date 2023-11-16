@@ -2,7 +2,9 @@
 
 ### Anna-Kyra 👩‍💻 
 
-* CSS Layout + hulp bij opbouw HTML
+* CSS Layout 
+
+* Hulp bij opbouw HTML
 
 * Buttons
 
