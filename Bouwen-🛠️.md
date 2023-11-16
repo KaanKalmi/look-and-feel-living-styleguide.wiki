@@ -4,8 +4,6 @@
 
 * CSS Layout 
 
-* Hulp bij opbouw HTML
-
 * Buttons
 
 * Forms
@@ -16,21 +14,17 @@
 
 * Radius
 
+
 ### Ilona 👩‍💻 
 
 * Typography
 
-*
 
 ### Metehan 👨‍💻 
 
 * Colors
 
-*
-
 ### Jason 👨‍💻 
-
-* Wiki
 
 * Navigation
 
