@@ -29,6 +29,8 @@ GEDAAN
 
 
 ### Metehan 👨‍💻 
+![image](https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/144008559/987c4959-08c7-464d-9cf7-0f79ec437bce)
+
 
 
 
