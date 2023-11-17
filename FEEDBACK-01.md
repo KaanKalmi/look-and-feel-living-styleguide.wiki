@@ -24,6 +24,11 @@ GEDAAN
 
 ### Kaan 👨‍💻 
 
+* [Issue 1](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/9)
+
+* [Issue 2](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/7)
+
+* [Issue 3](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/4)
 
 ### Ilona 👩‍💻 
 
