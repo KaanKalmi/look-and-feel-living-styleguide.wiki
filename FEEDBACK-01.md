@@ -1,4 +1,4 @@
-Hierbij de feedback die we hebben gekregen in de vorm van issues voor de styleguide samenwerking opdracht.
+Hierbij de feedback die we hebben gekregen in de vorm van [issues](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues) voor de styleguide samenwerking opdracht.
 
 ### Anna-Kyra 👩‍💻 
 
