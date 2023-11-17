@@ -3,3 +3,4 @@
 ### [Ontwerpen 🎨 ](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Ontwerpen-🎨)
 ### [Bouwen  ⚒️  ](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Bouwen-%F0%9F%9B%A0%EF%B8%8F)
 ### [Testen 🧪](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/Test-fases-🧪)
+### [Feedback](https://github.com/KaanKalmi/look-and-feel-living-styleguide/wiki/FEEDBACK-01)
