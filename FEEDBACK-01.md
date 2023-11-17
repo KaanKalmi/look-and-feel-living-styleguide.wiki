@@ -30,6 +30,8 @@ GEDAAN
 
 * [Issue 3](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/4)
 
+* [Issue 4](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/3)
+
 ### Ilona 👩‍💻 
 
 
