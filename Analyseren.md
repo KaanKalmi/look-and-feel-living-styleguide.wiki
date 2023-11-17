@@ -43,8 +43,9 @@ Voor de buttons hebben we ervoor gekozen een vriendelijke moderne uitstraling do
 
 ### Forms 📥 
 
-Voor de forms hebben we ervoor gekozen voor moderne 
+Voor de forms hebben we ervoor gekozen voor moderne met een witte achtergrond. De active state heeft een paarse border.
 
+<img width="1226" alt="Scherm­afbeelding 2023-11-17 om 09 43 19" src="https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/144000242/bab52338-8b55-4d7a-abbb-951887dd4bcc">
 
 
 
