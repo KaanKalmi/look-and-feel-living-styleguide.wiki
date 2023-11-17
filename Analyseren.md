@@ -34,10 +34,16 @@ We hebben gekozen voor een simpele navigatie met leuke hover effecten, yadayada
 
 ### Buttons ⏸️ 
 
-### Grafieken en Tabellen 📈
+Voor de buttons hebben we ervoor gekozen een vriendelijke moderne uitstraling doormiddel van ronde hoeken. De hover geeft een wat lichter effect en de active state is donkerder gevisualiseerd. Hierbij is ook de disabled state in de styleguide weergegeven wat met een transparantie van 50% word weergegeven. 
+
+**Hover:** filter: brightness(120%);
+**Active:** filter: brightness(80%);
+**Disabled:** opacity: 50%;
+<img width="698" alt="Scherm­afbeelding 2023-11-17 om 09 11 08" src="https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/144000242/1d9ec503-203f-4cbf-a48c-3bc2e2336423">
 
 ### Forms 📥 
 
+Voor de forms hebben we ervoor gekozen voor moderne 
 
 
 
