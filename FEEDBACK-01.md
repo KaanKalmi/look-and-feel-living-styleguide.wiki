@@ -25,12 +25,13 @@ GEDAAN
 ### Kaan 👨‍💻 
 
 * [Issue 1](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/9)
-
 * [Issue 2](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/7)
-
 * [Issue 3](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/4)
-
 * [Issue 4](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/3)
+* [Issue 5](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/16)
+* [Issue 6](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/13)
+* [Issue 7](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/12)
+* [Issue 8](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/5)
 
 ### Ilona 👩‍💻 
 
