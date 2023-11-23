@@ -10,13 +10,13 @@ Hierbij de feedback die we hebben gekregen in de vorm van [issues](https://githu
 
 * [Issue 3](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/1)
 
-**MOET NOG GEDAAN WORDEN**
-
-* [Issue 4](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/10)
-
 * [Issue 5](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/14)
 
 * [Issue 6](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/15)
+
+**MOET NOG GEDAAN WORDEN**
+
+* [Issue 4](https://github.com/KaanKalmi/look-and-feel-living-styleguide/issues/10)
 
 ### Kaan 👨‍💻 
 
