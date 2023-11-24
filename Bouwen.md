@@ -42,6 +42,8 @@ Toepassing van de waardes:
 
 ### Kaan
 
+[permalink naar css code (DRY STRUCTUUR EN CODE PROPERTIES)](https://github.com/KaanKalmi/look-and-feel-living-styleguide/blob/8639b188182a23f4c428708cb70099a4c0c4206c/css/02radius.css#L1-L37)
+
 ![image](https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/144000125/9d162970-e78b-4670-a7fa-c2875f94599d)
 
 Ik heb hier een screenshot van hoe ik de custom properties gebruik, hierbij heb ik gekozen voor de properties van text kleur, background kleur, section radius. *De custom property waardes zie je op de screenshot hierboven*
