@@ -44,6 +44,7 @@ Toepassing van de waardes:
 
 ![image](https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/144000125/9d162970-e78b-4670-a7fa-c2875f94599d)
 
+Ik heb hier een screenshot van hoe ik de custom properties gebruik, hierbij heb ik gekozen voor de properties van text kleur, background kleur, section radius. *De custom property waardes zie je op de screenshot hierboven*
 ### Ilona
 
 ![image](https://github.com/KaanKalmi/look-and-feel-living-styleguide/assets/144000125/8f7783e5-b896-4f05-a93b-cd9080c2c421)
